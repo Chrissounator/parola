@@ -1,0 +1,11 @@
+Parola — sources et licences des données
+
+Fréquences : FrequencyWords, Hermit Dave, d'après OpenSubtitles 2018 — contenu sous CC BY-SA 4.0
+  https://github.com/hermitdave/FrequencyWords
+Lemmes : lemmatization-lists, Michal Měchura — ODbL 1.0
+  https://github.com/michmech/lemmatization-lists
+  https://opendatacommons.org/licenses/odbl/1-0/
+
+Les données de langue de Parola (mots, traductions, phrases, textes), dérivées de ces listes,
+sont distribuées sous CC BY-SA 4.0 : https://creativecommons.org/licenses/by-sa/4.0/deed.fr
+Traductions, phrases et textes rédigés par Claude, non relus par un locuteur natif.
